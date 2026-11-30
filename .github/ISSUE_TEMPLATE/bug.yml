@@ -1,0 +1,24 @@
+name: Bug or browser problem
+description: A recipe looks wrong, stutters or breaks in a browser.
+labels: [bug]
+body:
+  - type: input
+    id: recipe
+    attributes:
+      label: Recipe
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser, version and OS
+      description: e.g. Safari 26.1 on iOS
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: A screen recording helps a lot. Mention whether reduced motion is on.
+    validations:
+      required: true

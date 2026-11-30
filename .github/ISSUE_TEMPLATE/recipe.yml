@@ -1,0 +1,15 @@
+name: Recipe request
+description: Propose a new recipe or an improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it do?
+      description: A link to an example helps.
+    validations:
+      required: true
+  - type: textarea
+    id: reduced
+    attributes:
+      label: What should people with reduced motion see instead?
