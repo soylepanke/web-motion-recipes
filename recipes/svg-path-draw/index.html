@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SVG path drawing · web-motion-recipes</title>
+  <meta name="description" content="A line that draws itself, with pathLength and stroke-dashoffset. No measuring, no JavaScript for the motion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>SVG path drawing</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/svg-path-draw">View code</a></nav>
+
+  <main class="pd-stage">
+    <p class="demo-note">Drawn with CSS · <button class="pd-replay" type="button">Replay</button></p>
+    <svg class="draw" viewBox="0 0 1000 420" preserveAspectRatio="xMinYMid meet" role="img" aria-label="A single flowing line that loops twice and ends in a dot">
+      <path class="draw__path" pathLength="1" d="M40,300 C150,120 260,80 330,170 C400,260 300,350 250,280 C200,210 330,90 470,120 C610,150 560,330 650,330 C740,330 760,170 860,150 C920,138 950,170 960,200"/>
+      <path class="draw__path draw__path--echo" pathLength="1" d="M40,330 C170,200 280,170 360,230 C440,290 520,250 600,220 C700,180 800,250 960,240"/>
+      <circle class="draw__dot" cx="960" cy="200" r="12"/>
+    </svg>
+    <h1 class="pd-title">One line,<br>drawn in one breath.</h1>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

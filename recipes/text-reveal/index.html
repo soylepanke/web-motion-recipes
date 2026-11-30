@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text reveal · web-motion-recipes</title>
+  <meta name="description" content="Reveal text by lines, words or letters from behind a mask, with GSAP SplitText and motion-tokens curves.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('reveal-pending'); setTimeout(() => document.documentElement.classList.remove('reveal-pending'), 3000);</script>
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Text reveal</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/text-reveal">View code</a></nav>
+
+  <main class="tr-stage">
+    <p class="tr-label" data-reveal="words">Lines · words · letters</p>
+    <h1 class="tr-title" data-reveal="lines">Motion lives in the space between two keyframes.</h1>
+    <p class="tr-lede" data-reveal="words">Each piece rises from behind its own mask with the enter curve, a beat after the one before. Resize the window: the lines are split again and the text stays readable.</p>
+    <p class="tr-word" data-reveal="chars" aria-label="Keyframe">Keyframe</p>
+    <button class="tr-replay" type="button">Replay</button>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/CustomEase.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Infinite marquee · web-motion-recipes</title>
+  <meta name="description" content="A seamless infinite marquee in pure CSS, with pause on hover, focus and a pause button.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Infinite marquee</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/marquee">View code</a></nav>
+
+  <main class="mq-stage">
+    <p class="demo-note">Hover, focus or press pause</p>
+
+    <section class="marquee" aria-label="What we do">
+      <div class="marquee__track">
+        <ul class="marquee__group">
+          <li>Title sequences</li>
+          <li>Brand motion</li>
+          <li>Product films</li>
+          <li>Kinetic type</li>
+          <li>Motion systems</li>
+        </ul>
+        <ul class="marquee__group" aria-hidden="true">
+          <li>Title sequences</li>
+          <li>Brand motion</li>
+          <li>Product films</li>
+          <li>Kinetic type</li>
+          <li>Motion systems</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="marquee marquee--reverse marquee--outline" aria-label="Tools">
+      <div class="marquee__track">
+        <ul class="marquee__group">
+          <li>After Effects</li>
+          <li>CSS</li>
+          <li>Remotion</li>
+          <li>GSAP</li>
+          <li>ffmpeg</li>
+        </ul>
+        <ul class="marquee__group" aria-hidden="true">
+          <li>After Effects</li>
+          <li>CSS</li>
+          <li>Remotion</li>
+          <li>GSAP</li>
+          <li>ffmpeg</li>
+        </ul>
+      </div>
+    </section>
+
+    <button class="marquee-toggle" type="button" aria-pressed="false">Pause</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Popover entry and exit · web-motion-recipes</title>
+  <meta name="description" content="A popover that animates in and out with @starting-style and transition-behavior: allow-discrete. HTML and CSS only.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Popover entry and exit</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/popover-entry">View code</a></nav>
+
+  <main class="po-stage">
+    <p class="demo-note">HTML popover + CSS only</p>
+    <h1>Enter soft, leave fast.</h1>
+    <button class="po-trigger" type="button" popovertarget="share">Share project</button>
+
+    <div class="po" id="share" popover>
+      <p class="po__title">Share “Dune titles”</p>
+      <ul class="po__list">
+        <li><button type="button" popovertarget="share" popovertargetaction="hide">Copy link</button></li>
+        <li><button type="button" popovertarget="share" popovertargetaction="hide">Embed code</button></li>
+        <li><button type="button" popovertarget="share" popovertargetaction="hide">Download stills</button></li>
+      </ul>
+      <button class="po__close" type="button" popovertarget="share" popovertargetaction="hide">Close</button>
+    </div>
+  </main>
+</body>
+</html>
