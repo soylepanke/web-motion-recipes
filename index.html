@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>web-motion-recipes</title>
+  <meta name="description" content="Copy-paste web animation recipes with motion-design craft. Native CSS first, reduced-motion ready, built on motion-tokens.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff6a3d'/%3E%3Cpath d='M7 24 C 14 24, 12 8, 25 8' stroke='%23140f0c' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <link rel="stylesheet" href="shared/demo.css">
+  <link rel="stylesheet" href="shared/gallery.css">
+</head>
+<body>
+  <header class="g-top">
+    <a class="g-brand" href="https://lepanke.com">lepanke</a>
+    <span class="g-sep">/</span>
+    <span>web-motion-recipes</span>
+    <a class="g-gh" href="https://github.com/soylepanke/web-motion-recipes">GitHub</a>
+  </header>
+
+  <main class="g-main">
+    <section class="g-hero">
+      <p class="demo-note">14 recipes · copy, paste, ship</p>
+      <h1>Web animation with<br>a motion designer’s timing.</h1>
+      <p class="g-lede">Each recipe is one folder: an HTML file, a stylesheet and, only when it earns its place, a script. Native CSS first. Every recipe respects reduced motion with a real alternative and uses the curves from <a href="https://github.com/soylepanke/motion-tokens">motion-tokens</a>.</p>
+    </section>
+
+    <fieldset class="g-filter">
+      <legend class="demo-note">Technique</legend>
+      <label><input type="radio" name="kind" value="all" checked> All</label>
+      <label><input type="radio" name="kind" value="css"> CSS</label>
+      <label><input type="radio" name="kind" value="scroll"> Scroll-driven</label>
+      <label><input type="radio" name="kind" value="vt"> View Transitions</label>
+      <label><input type="radio" name="kind" value="js"> JavaScript</label>
+      <label><input type="radio" name="kind" value="gsap"> GSAP</label>
+    </fieldset>
+
+    <ul class="g-grid">
+      <li class="g-card" data-kind="gsap">
+        <a href="recipes/text-reveal/">
+          <span class="g-preview"><iframe src="recipes/text-reveal/index.html?embed" title="Text reveal preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Text reveal</span><span class="g-tag">GSAP SplitText</span></span>
+          <span class="g-desc">Lines, words or letters rising from behind a mask.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="css">
+        <a href="recipes/marquee/">
+          <span class="g-preview"><iframe src="recipes/marquee/index.html?embed" title="Infinite marquee preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Infinite marquee</span><span class="g-tag">CSS</span></span>
+          <span class="g-desc">A seamless loop with pause on hover, focus and button.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="scroll">
+        <a href="recipes/layered-parallax/">
+          <span class="g-preview"><iframe src="recipes/layered-parallax/index.html?embed" title="Layered parallax preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Layered parallax</span><span class="g-tag">Scroll-driven</span></span>
+          <span class="g-desc">Depth from scroll: each layer at its own speed.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="js">
+        <a href="recipes/magnetic-button/">
+          <span class="g-preview"><iframe src="recipes/magnetic-button/index.html?embed" title="Magnetic button preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Magnetic button</span><span class="g-tag">JS + spring</span></span>
+          <span class="g-desc">Leans towards the pointer, springs back.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="js">
+        <a href="recipes/custom-cursor/">
+          <span class="g-preview"><iframe src="recipes/custom-cursor/index.html?embed" title="Custom cursor preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Custom cursor</span><span class="g-tag">JS</span></span>
+          <span class="g-desc">A dot, a trailing ring and labels on hover.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="scroll">
+        <a href="recipes/clip-path-reveal/">
+          <span class="g-preview"><iframe src="recipes/clip-path-reveal/index.html?embed" title="Clip-path image reveal preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Clip-path image reveal</span><span class="g-tag">Scroll-driven</span></span>
+          <span class="g-desc">Wipe the frame open while the image settles.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="js">
+        <a href="recipes/counter/">
+          <span class="g-preview"><iframe src="recipes/counter/index.html?embed" title="Animated counter preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Animated counter</span><span class="g-tag">JS</span></span>
+          <span class="g-desc">Counts up in view, any locale, no layout shift.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="js">
+        <a href="recipes/staggered-cards/">
+          <span class="g-preview"><iframe src="recipes/staggered-cards/index.html?embed" title="Staggered cards preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Staggered cards</span><span class="g-tag">CSS + tiny JS</span></span>
+          <span class="g-desc">A grid that enters as one diagonal wave.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="scroll">
+        <a href="recipes/pinned-progress/">
+          <span class="g-preview"><iframe src="recipes/pinned-progress/index.html?embed" title="Pinned section preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Pinned section</span><span class="g-tag">Scroll-driven</span></span>
+          <span class="g-desc">Steps that take turns while the panel stays put.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="vt">
+        <a href="recipes/page-transition/">
+          <span class="g-preview"><iframe src="recipes/page-transition/index.html?embed" title="Page transition preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Page transition</span><span class="g-tag">View Transitions</span></span>
+          <span class="g-desc">A card that grows into its page and back.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="css">
+        <a href="recipes/svg-path-draw/">
+          <span class="g-preview"><iframe src="recipes/svg-path-draw/index.html?embed" title="SVG path drawing preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">SVG path drawing</span><span class="g-tag">CSS</span></span>
+          <span class="g-desc">A line that draws itself, ending in a spring.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="scroll">
+        <a href="recipes/horizontal-scroll/">
+          <span class="g-preview"><iframe src="recipes/horizontal-scroll/index.html?embed" title="Horizontal scroll preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Horizontal scroll</span><span class="g-tag">Scroll-driven</span></span>
+          <span class="g-desc">Scroll down, move sideways; swipe fallback.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="css">
+        <a href="recipes/popover-entry/">
+          <span class="g-preview"><iframe src="recipes/popover-entry/index.html?embed" title="Popover entry and exit preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Popover entry and exit</span><span class="g-tag">CSS</span></span>
+          <span class="g-desc">Enter soft, leave fast, with @starting-style.</span>
+        </a>
+      </li>
+      <li class="g-card" data-kind="scroll">
+        <a href="recipes/scroll-progress/">
+          <span class="g-preview"><iframe src="recipes/scroll-progress/index.html?embed" title="Reading progress bar preview" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+          <span class="g-meta"><span class="g-name">Reading progress bar</span><span class="g-tag">Scroll-driven</span></span>
+          <span class="g-desc">Three lines of CSS on the page scroll.</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="g-foot">
+    <p class="demo-note">Part of a small motion toolkit</p>
+    <ul class="g-eco">
+      <li><a href="https://github.com/soylepanke/motion-tokens">motion-tokens</a><span>easings, durations, springs</span></li>
+      <li><a href="https://github.com/soylepanke/web-motion-recipes">web-motion-recipes</a><span>copy-paste web animations</span></li>
+      <li><a href="https://github.com/soylepanke/ae-expressions">ae-expressions</a><span>After Effects expressions</span></li>
+      <li><a href="https://github.com/soylepanke/remotion-motion-kit">remotion-motion-kit</a><span>motion graphics in code</span></li>
+      <li><a href="https://github.com/soylepanke/motion-delivery">motion-delivery</a><span>export video for web and social</span></li>
+    </ul>
+    <p class="g-credit">Made by Juan Carlos · <a href="https://lepanke.com">lepanke.com</a> · MIT</p>
+  </footer>
+</body>
+</html>
