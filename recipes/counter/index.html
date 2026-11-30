@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animated counter · web-motion-recipes</title>
+  <meta name="description" content="Numbers that count up when they come into view, formatted for any locale, with no layout shift.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Animated counter</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/counter">View code</a></nav>
+
+  <main class="ct-stage">
+    <p class="demo-note">Counts when it comes into view · <button class="ct-replay" type="button">Replay</button></p>
+    <dl class="ct-stats">
+      <div class="ct-stat">
+        <dt>Frames rendered this year</dt>
+        <dd><span class="counter" data-to="128460">128,460</span></dd>
+      </div>
+      <div class="ct-stat">
+        <dt>Delivered on time</dt>
+        <dd><span class="counter" data-to="98.6" data-decimals="1" data-suffix="%">98.6%</span></dd>
+      </div>
+      <div class="ct-stat">
+        <dt>Average views per film</dt>
+        <dd><span class="counter" data-to="3.2" data-decimals="1" data-suffix="M">3.2M</span></dd>
+      </div>
+    </dl>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

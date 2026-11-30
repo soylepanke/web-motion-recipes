@@ -1,0 +1,47 @@
+/* Staggered cards.
+   script.js sets --i on each card (its place in the diagonal wave) and adds
+   .is-in when the grid scrolls into view. Without JavaScript, cards are just visible. */
+
+.stagger {
+  --stagger-step: 70ms; /* delay between one diagonal and the next */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* hide only when scripting is on, so the content never depends on JS */
+@media (scripting: enabled) {
+  .stagger > * {
+    opacity: 0;
+    transform: translateY(28px) scale(0.98);
+  }
+  .stagger.is-in > * {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity var(--duration-slow) var(--ease-standard),
+      transform var(--duration-slower) var(--ease-enter);
+    transition-delay: calc(var(--i, 0) * var(--stagger-step));
+  }
+}
+
+/* Reduced motion: no travel, a quicker fade and a shorter beat between cards. */
+@media (scripting: enabled) and (prefers-reduced-motion: reduce) {
+  .stagger { --stagger-step: 30ms; }
+  .stagger > * { transform: none; }
+  .stagger.is-in > * { transition: opacity var(--duration-base) var(--ease-standard); transition-delay: calc(var(--i, 0) * var(--stagger-step)); }
+}
+
+/* demo layout */
+.sc-stage { max-width: 1180px; margin: 0 auto; padding: 0 28px 30vh; }
+.sc-head { min-height: 85svh; display: grid; align-content: center; gap: 18px; max-width: 640px; color: var(--muted, #9c9488); font-size: 18px; }
+.sc-head h1 { margin: 0; color: var(--text, #f0ebe2); font: 700 clamp(44px, 7.4vw, 96px)/0.98 var(--font-display, system-ui, sans-serif); letter-spacing: -0.035em; }
+.sc-head p { margin: 0; }
+.sc-replay { border: 0; background: none; color: var(--accent, #ff6a3d); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 0; }
+.card { padding: 22px; border: 1px solid #2d2924; border-radius: 18px; background: #171512; }
+.card h2 { margin: 18px 0 6px; font: 600 20px var(--font-display, system-ui, sans-serif); }
+.card p { margin: 0; color: var(--muted, #9c9488); font-size: 15px; }
+.card__swatch { display: block; height: 120px; border-radius: 12px; background: linear-gradient(135deg, hsl(var(--h) 100% 62%), hsl(calc(var(--h) + 10) 40% 18%)); }

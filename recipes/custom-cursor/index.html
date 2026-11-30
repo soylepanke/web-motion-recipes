@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom cursor · web-motion-recipes</title>
+  <meta name="description" content="A dot and a trailing ring that react to links and projects. Mouse only, frame-rate independent, respects reduced motion.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Custom cursor</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/custom-cursor">View code</a></nav>
+
+  <main class="cc-stage">
+    <p class="demo-note">Move the mouse · hover the projects</p>
+    <h1 class="cc-title">Selected work</h1>
+    <div class="cc-grid">
+      <a class="cc-tile cc-tile--a" href="#" data-cursor="View"><span>Opening titles</span></a>
+      <a class="cc-tile cc-tile--b" href="#" data-cursor="View"><span>Brand system</span></a>
+      <a class="cc-tile cc-tile--c" href="#" data-cursor="Play"><span>Product film</span></a>
+    </div>
+    <p class="cc-links"><a href="#">About</a> · <a href="#">Contact</a></p>
+  </main>
+
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"><span class="cursor__label"></span></div>
+    <div class="cursor__dot"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

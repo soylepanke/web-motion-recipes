@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Magnetic button · web-motion-recipes</title>
+  <meta name="description" content="Buttons that lean towards the pointer and spring back with a motion-tokens spring.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Magnetic button</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/magnetic-button">View code</a></nav>
+
+  <main class="mg-stage">
+    <p class="demo-note">Bring your pointer close</p>
+    <div class="mg-row">
+      <a class="magnetic" href="#" data-magnetic="0.35">
+        <span class="magnetic__label">Start a project</span>
+      </a>
+      <button class="magnetic magnetic--round" type="button" data-magnetic="0.5" aria-label="Next">
+        <span class="magnetic__label">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

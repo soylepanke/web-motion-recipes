@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Staggered cards · web-motion-recipes</title>
+  <meta name="description" content="A grid that enters as a diagonal wave: each card a beat after its neighbour, whatever the number of columns.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Staggered cards</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/staggered-cards">View code</a></nav>
+
+  <main class="sc-stage">
+    <header class="sc-head">
+      <p class="demo-note">Scroll · <button class="sc-replay" type="button">Replay</button></p>
+      <h1>Choreography, not confetti.</h1>
+      <p>Cards enter as one diagonal wave from the top-left corner. The delay comes from each card’s row and column, so the wave keeps its shape on any screen.</p>
+    </header>
+    <ul class="stagger" data-stagger>
+      <li class="card"><span class="card__swatch" style="--h: 18"></span><h2>Anticipation</h2><p>A small move against the direction of the big one.</p></li>
+      <li class="card"><span class="card__swatch" style="--h: 28"></span><h2>Overshoot</h2><p>Arrive, pass the mark, come back to rest.</p></li>
+      <li class="card"><span class="card__swatch" style="--h: 38"></span><h2>Follow-through</h2><p>The parts that keep moving after the body stops.</p></li>
+      <li class="card"><span class="card__swatch" style="--h: 12"></span><h2>Slow in, slow out</h2><p>Speed belongs in the middle of a move.</p></li>
+      <li class="card"><span class="card__swatch" style="--h: 24"></span><h2>Arcs</h2><p>Natural paths curve; straight lines feel mechanical.</p></li>
+      <li class="card"><span class="card__swatch" style="--h: 34"></span><h2>Staging</h2><p>One idea at a time, with the eye already in the right place.</p></li>
+      <li class="card"><span class="card__swatch" style="--h: 8"></span><h2>Timing</h2><p>The number of frames is the weight of the thing.</p></li>
+      <li class="card"><span class="card__swatch" style="--h: 20"></span><h2>Spacing</h2><p>How far it travels between frames is how fast it feels.</p></li>
+      <li class="card"><span class="card__swatch" style="--h: 30"></span><h2>Rest</h2><p>A pause gives the next move somewhere to start from.</p></li>
+    </ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
