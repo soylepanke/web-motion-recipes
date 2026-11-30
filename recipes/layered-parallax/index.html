@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layered parallax · web-motion-recipes</title>
+  <meta name="description" content="Depth from scroll with CSS scroll-driven animations: each layer moves at its own speed, no JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Layered parallax</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/layered-parallax">View code</a></nav>
+
+  <header class="px-hero">
+    <svg class="px-layer" style="--lag: 0.75" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle cx="980" cy="250" r="92" fill="#ffb38a"/>
+    </svg>
+    <svg class="px-layer" style="--lag: 0.6" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path fill="#6b3a28" d="M0,330 C180,270 320,300 480,262 C640,224 760,282 920,252 C1080,222 1240,244 1440,200 V600 H0Z"/>
+    </svg>
+    <svg class="px-layer" style="--lag: 0.45" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path fill="#4e2a1e" d="M0,382 C200,332 300,362 460,332 C620,302 740,362 900,342 C1060,322 1220,302 1440,322 V600 H0Z"/>
+    </svg>
+    <div class="px-title" style="--lag: 0.5">
+      <p class="demo-note">Scroll</p>
+      <h1>Depth is a timing problem.</h1>
+    </div>
+    <svg class="px-layer" style="--lag: 0.3" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path fill="#371e16" d="M0,432 C160,402 320,442 520,402 C720,362 860,422 1040,412 C1220,402 1320,382 1440,392 V600 H0Z"/>
+    </svg>
+    <svg class="px-layer" style="--lag: 0.15" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path fill="#24140e" d="M0,482 C240,452 380,502 600,472 C820,442 980,502 1180,482 C1300,472 1380,462 1440,467 V600 H0Z"/>
+    </svg>
+    <svg class="px-layer" style="--lag: 0" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path fill="#0f0e0c" d="M0,542 C200,522 420,562 640,542 C860,522 1100,562 1440,532 V600 H0Z"/>
+    </svg>
+  </header>
+
+  <main class="px-content">
+    <h2>Far things move slowly.</h2>
+    <p>Each layer gets a <code>--lag</code> between 0 and 1. While the header scrolls away, a layer is pushed down by that fraction of the scroll, so the far hills drift and the near ones keep up with the page. The timeline is the header itself (<code>view-timeline</code>), so nothing runs when it is off screen.</p>
+    <p>Only <code>transform</code> and <code>opacity</code> change, and the browser drives them from scroll position — no scroll listeners, no JavaScript.</p>
+  </main>
+</body>
+</html>

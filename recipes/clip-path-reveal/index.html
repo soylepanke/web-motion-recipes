@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clip-path image reveal · web-motion-recipes</title>
+  <meta name="description" content="Images uncovered by clip-path as they scroll into view, with a counter-zoom inside. CSS scroll-driven animations, no JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Clip-path image reveal</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/clip-path-reveal">View code</a></nav>
+
+  <main class="cr-stage">
+    <header class="cr-intro">
+      <p class="demo-note">Scroll</p>
+      <h1>Uncover, don’t fade.</h1>
+      <p>A clip-path wipes the frame open while the picture inside settles from a slight zoom. The two move together and the image feels revealed, not pasted.</p>
+    </header>
+
+    <figure class="cr-figure">
+      <div class="reveal reveal--up">
+        <div class="reveal__media art art--sun" role="img" aria-label="Abstract poster: an orange sun over dark stripes"></div>
+      </div>
+      <figcaption>Wipe up · <code>inset()</code></figcaption>
+    </figure>
+
+    <figure class="cr-figure">
+      <div class="reveal reveal--side">
+        <div class="reveal__media art art--grid" role="img" aria-label="Abstract poster: a grid of warm squares"></div>
+      </div>
+      <figcaption>Wipe from the side · <code>inset()</code></figcaption>
+    </figure>
+
+    <figure class="cr-figure">
+      <div class="reveal reveal--iris">
+        <div class="reveal__media art art--rings" role="img" aria-label="Abstract poster: concentric rings"></div>
+      </div>
+      <figcaption>Iris · <code>circle()</code></figcaption>
+    </figure>
+  </main>
+</body>
+</html>

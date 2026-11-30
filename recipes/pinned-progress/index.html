@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pinned section with progress · web-motion-recipes</title>
+  <meta name="description" content="A section that stays in place while you scroll through its steps, with a progress bar. CSS scroll-driven animations and position: sticky.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Pinned section with progress</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/pinned-progress">View code</a></nav>
+
+  <header class="pp-intro">
+    <p class="demo-note">Scroll</p>
+    <h1>Three steps, one place.</h1>
+  </header>
+
+  <section class="pin" aria-label="How a motion piece is made">
+    <div class="pin__sticky">
+      <div class="pin__bar" aria-hidden="true"><span></span></div>
+      <div class="pin__shape" aria-hidden="true"></div>
+      <ol class="pin__steps">
+        <li class="pin__step" style="--n: 0">
+          <span class="pin__num">01</span>
+          <h2>Sketch</h2>
+          <p>Find the idea on paper. Timing in thumbnails, not in pixels.</p>
+        </li>
+        <li class="pin__step" style="--n: 1">
+          <span class="pin__num">02</span>
+          <h2>Block</h2>
+          <p>Key poses only, held. If it reads in stepped mode, it will read in motion.</p>
+        </li>
+        <li class="pin__step" style="--n: 2">
+          <span class="pin__num">03</span>
+          <h2>Polish</h2>
+          <p>Curves, overlap and follow-through. This is where it starts to feel alive.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <footer class="pp-outro"><p>And the page carries on.</p></footer>
+</body>
+</html>

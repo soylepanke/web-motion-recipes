@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horizontal scroll · web-motion-recipes</title>
+  <meta name="description" content="Scroll down, move sideways: a pinned track driven by CSS scroll-driven animations, with a native swipe fallback.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Horizontal scroll</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/horizontal-scroll">View code</a></nav>
+
+  <header class="hs-intro">
+    <p class="demo-note">Scroll down</p>
+    <h1>Down is sideways.</h1>
+  </header>
+
+  <section class="hs" aria-label="Frames">
+    <div class="hs__sticky">
+      <ol class="hs__track">
+        <li class="hs__panel"><span class="hs__frame"><span class="hs__art" style="--a: #ff6a3d; --b: #3b1d13"></span></span><h2>Frame 01</h2><p>Establish.</p></li>
+        <li class="hs__panel"><span class="hs__frame"><span class="hs__art" style="--a: #e9dcc6; --b: #2d2924"></span></span><h2>Frame 02</h2><p>Push in.</p></li>
+        <li class="hs__panel"><span class="hs__frame"><span class="hs__art" style="--a: #ffb38a; --b: #5a1d0e"></span></span><h2>Frame 03</h2><p>Reveal.</p></li>
+        <li class="hs__panel"><span class="hs__frame"><span class="hs__art" style="--a: #c4552e; --b: #1f1c18"></span></span><h2>Frame 04</h2><p>Hold.</p></li>
+        <li class="hs__panel"><span class="hs__frame"><span class="hs__art" style="--a: #f0ebe2; --b: #3a332b"></span></span><h2>Frame 05</h2><p>Resolve.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <footer class="hs-outro"><p>Back to vertical.</p></footer>
+</body>
+</html>

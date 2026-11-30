@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading progress bar · web-motion-recipes</title>
+  <meta name="description" content="A reading progress bar driven by the page scroll, in three lines of CSS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Reading progress bar</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/scroll-progress">View code</a></nav>
+
+  <div class="progress" aria-hidden="true"></div>
+
+  <article class="sp-article">
+    <p class="demo-note">Scroll to read</p>
+    <h1>Motion is a promise about time.</h1>
+    <p class="sp-lede">A few notes on why curves and durations decide whether an interface feels considered or merely animated.</p>
+
+    <h2>Every move answers a question</h2>
+    <p>Where did this come from, where is it going, and how much does it weigh? A panel that slides in from the right tells you it lives there. A card that grows out of the thing you tapped tells you they are the same thing. When motion answers those questions, people stop noticing it and start trusting the interface.</p>
+    <p>When it answers nothing, it is decoration, and decoration has a cost: every frame you spend on it is a frame the person spends waiting.</p>
+
+    <h2>Duration is weight</h2>
+    <p>Small things move quickly. A toggle that takes half a second feels broken; a full-screen transition that takes a tenth of a second feels like a glitch. Pick the duration from the size of the change and the distance travelled, and keep the scale small: five or six values cover almost everything.</p>
+    <p>Exits should be shorter than entrances. Something that is leaving has already been understood; nobody needs to watch it go.</p>
+
+    <h2>Curves are character</h2>
+    <p>Linear motion reads as mechanical: conveyor belts, loading bars, things with no mass. Almost everything else accelerates and decelerates. An object arriving on screen should be fast at first and settle gently, the way a ball rolls to a stop. An object leaving should do the opposite, gathering speed as it goes.</p>
+    <p>Moving from one place to another, ease both ends. A move that starts and stops softly looks deliberate; one that starts abruptly looks pushed.</p>
+
+    <h2>Springs remember</h2>
+    <p>A cubic-bezier always takes the same time. A spring takes the time it needs, and when it is interrupted it carries its speed into the next move. For anything a hand can grab — sheets, drawers, draggable cards — that memory is what makes it feel physical.</p>
+
+    <h2>Respect the people who said no</h2>
+    <p>Some people ask their system for reduced motion because movement makes them unwell. Honour it with a real alternative: a fade instead of a slide, an instant state instead of a counter, a still image instead of a parallax. The information should survive; only the movement should go.</p>
+    <p>Done well, nobody will thank you for any of this. They will just find the thing easy to use.</p>
+  </article>
+</body>
+</html>
