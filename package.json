@@ -1,0 +1,14 @@
+{
+  "name": "web-motion-recipes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Copy-paste web animation recipes with motion-design craft. Native CSS first, reduced-motion ready.",
+  "license": "MIT",
+  "author": "Juan Carlos (lepanke) (https://lepanke.com)",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node scripts/check.mjs",
+    "dev": "python3 -m http.server 4174"
+  }
+}
