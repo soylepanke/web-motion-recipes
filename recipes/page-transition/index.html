@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page transition · web-motion-recipes</title>
+  <meta name="description" content="A card that grows into its detail page and back, with the View Transitions API. The browser back button works too.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- motion-tokens: easings, durations and springs (https://github.com/soylepanke/motion-tokens) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/soylepanke/motion-tokens@1/dist/tokens.css">
+  <!-- demo page chrome only; not needed to use the recipe -->
+  <link rel="stylesheet" href="../../shared/demo.css">
+  <script src="../../shared/demo.js"></script>
+  <!-- the recipe -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="demo-bar" aria-label="Demo"><a href="../../">← All recipes</a><strong>Page transition</strong><a class="demo-code" href="https://github.com/soylepanke/web-motion-recipes/tree/main/recipes/page-transition">View code</a></nav>
+
+  <main class="pt-app" id="app">
+    <section class="pt-list" data-view="list">
+      <p class="demo-note">Open a project · the back button works</p>
+      <h1>Projects</h1>
+      <ul class="pt-grid">
+        <li><a class="pt-card" href="#dune" data-id="dune"><span class="pt-art pt-art--dune"></span><span class="pt-name">Dune titles</span></a></li>
+        <li><a class="pt-card" href="#signal" data-id="signal"><span class="pt-art pt-art--signal"></span><span class="pt-name">Signal identity</span></a></li>
+        <li><a class="pt-card" href="#orbit" data-id="orbit"><span class="pt-art pt-art--orbit"></span><span class="pt-name">Orbit film</span></a></li>
+        <li><a class="pt-card" href="#grain" data-id="grain"><span class="pt-art pt-art--grain"></span><span class="pt-name">Grain loops</span></a></li>
+      </ul>
+    </section>
+
+    <article class="pt-detail" data-view="detail" hidden>
+      <a class="pt-back" href="#">← Projects</a>
+      <span class="pt-art pt-hero"></span>
+      <h1 class="pt-name pt-title"></h1>
+      <div class="pt-body">
+        <p>The card did not disappear: the browser captured it, captured the new page, and morphed one into the other. Everything else crossfades. Your code only swaps the DOM inside <code>document.startViewTransition()</code>.</p>
+        <p>Press the browser’s back button or the link above and the same transition plays in reverse.</p>
+      </div>
+    </article>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
